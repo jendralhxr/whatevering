@@ -54,7 +54,7 @@ line_y = -0.09
 text_y = -0.14
 
 groups = [
-    (0, 2, "Thraustochytriaceae"),
+    (0, 2, "Thraustochytriaceae sp."),
     (3, 5, "Crypthecodinium cohnii"),
     (6, 6, "Control"),
 ]
